@@ -1,0 +1,18 @@
+# Data and Results
+capers_nationwide/
+capers_manifest.json
+session_cookies.json
+*.zip
+*.docx
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+dev/
+development/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
